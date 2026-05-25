@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg:             #080910;
+  --bg-card:        #0f1117;
+  --bg-glass:       rgba(255, 255, 255, 0.035);
+  --bg-glass-hover: rgba(255, 255, 255, 0.065);
+  --border:         rgba(255, 255, 255, 0.07);
+  --border-bright:  rgba(255, 255, 255, 0.14);
+
+  --primary:       #7c3aed;
+  --primary-dim:   rgba(124, 58, 237, 0.12);
+  --primary-glow:  rgba(124, 58, 237, 0.25);
+  --secondary:     #06b6d4;
+  --secondary-dim: rgba(6, 182, 212, 0.12);
+  --accent:        #f59e0b;
+  --accent-dim:    rgba(245, 158, 11, 0.12);
+  --success:       #10b981;
+  --success-dim:   rgba(16, 185, 129, 0.12);
+  --danger:        #ef4444;
+
+  --text:          #f1f5f9;
+  --text-dim:      #94a3b8;
+  --text-muted:    #475569;
+
+  --font-head: 'Syne', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+
+  --radius:    18px;
+  --radius-sm: 12px;
+  --radius-xs: 8px;
+
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur:  200ms;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--secondary);
+  text-decoration: none;
+}
+a:hover { opacity: 0.8; }
+
+ul { list-style: none; }
+
+button { cursor: pointer; font-family: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0ms !important; }
+}
